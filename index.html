@@ -1,904 +1,433 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Islam Mohammad Shahidul | Ultra Premium Portfolio</title>
-<meta content="Ultra premium portfolio of Islam Mohammad Shahidul – Smart Security System Engineer specializing in CCTV, cloud intercom, access control, and network integration." name="description"/>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shahidul engineer portfolio</title>
+<meta name="claude:search" content="A one-page personal portfolio website for a smart security system engineer. Visitors browse condominium security projects, work history, education, capabilities, a site gallery, handover documents and contact details. It has a deep petrol-blue hero with an illustrated condo tower, intercom panel and CCTV camera, then clean white sections with status-tagged project cards. Also called a resume site, CV website or engineer portfolio.">
+<meta name="description" content="Islam Mohammad Shahidul — Smart Security System Engineer in Singapore. CCTV, cloud intercom, access control and network handover for condominiums.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-    :root {
-      --bg: #070b16;
-      --bg-2: #0b1328;
-      --panel: rgba(255,255,255,.055);
-      --panel-2: rgba(255,255,255,.03);
-      --text: #eef4ff;
-      --muted: #a8b7d8;
-      --line: rgba(255,255,255,.10);
-      --accent: #63b5ff;
-      --accent-2: #8e7cff;
-      --accent-3: #7cf0cf;
-      --gold: #ffd978;
-      --shadow: 0 24px 60px rgba(0,0,0,.35);
-      --radius: 22px;
-      --max: 1220px;
-    }
-
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
-      color: var(--text);
-      background:
-        radial-gradient(circle at top left, rgba(99,181,255,.14), transparent 24%),
-        radial-gradient(circle at top right, rgba(142,124,255,.10), transparent 22%),
-        linear-gradient(180deg, #050a14 0%, #091224 45%, #070b16 100%);
-      line-height: 1.65;
-    }
-
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { opacity: .92; }
-
-    .container {
-      width: min(calc(100% - 32px), var(--max));
-      margin: 0 auto;
-    }
-
-    .nav {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      backdrop-filter: blur(14px);
-      background: rgba(5,10,20,.75);
-      border-bottom: 1px solid var(--line);
-    }
-
-    .nav-inner {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 16px;
-      padding: 14px 0;
-    }
-
-    .brand {
-      color: var(--text);
-      font-weight: 800;
-      letter-spacing: .2px;
-    }
-
-    .menu {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .menu a {
-      color: var(--muted);
-      padding: 8px 12px;
-      border-radius: 999px;
-      transition: .22s ease;
-    }
-
-    .menu a:hover {
-      color: var(--text);
-      background: rgba(255,255,255,.06);
-      transform: translateY(-1px);
-    }
-
-    .hero {
-      padding: 78px 0 34px;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background:
-        radial-gradient(circle at 20% 10%, rgba(124,240,207,.08), transparent 20%),
-        radial-gradient(circle at 80% 0%, rgba(99,181,255,.10), transparent 22%);
-      pointer-events: none;
-    }
-
-    .hero-grid {
-      position: relative;
-      display: grid;
-      grid-template-columns: 1.12fr .88fr;
-      gap: 28px;
-      align-items: center;
-    }
-
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      padding: 8px 14px;
-      border-radius: 999px;
-      background: rgba(255,255,255,.04);
-      border: 1px solid var(--line);
-      color: var(--muted);
-      font-size: .93rem;
-      margin-bottom: 18px;
-    }
-
-    .dot {
-      width: 10px; height: 10px; border-radius: 50%;
-      background: linear-gradient(135deg, var(--accent-3), var(--accent));
-      box-shadow: 0 0 18px rgba(124,240,207,.45);
-    }
-
-    h1 {
-      margin: 0 0 10px;
-      font-size: clamp(2.5rem, 5vw, 5rem);
-      line-height: 1.02;
-      letter-spacing: -.04em;
-    }
-
-    .highlight {
-      background: linear-gradient(135deg, #edf6ff, #8fc5ff 55%, #cabdff);
-      -webkit-background-clip: text;
-      background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    .subtitle {
-      font-size: clamp(1.08rem, 1.8vw, 1.36rem);
-      color: #cdd9f6;
-      font-weight: 700;
-      margin-bottom: 14px;
-    }
-
-    .lead {
-      color: var(--muted);
-      max-width: 68ch;
-      margin-bottom: 24px;
-      font-size: 1.04rem;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 20px;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      padding: 13px 18px;
-      border-radius: 15px;
-      font-weight: 800;
-      border: 1px solid var(--line);
-      box-shadow: var(--shadow);
-      transition: .22s ease;
-    }
-
-    .btn:hover { transform: translateY(-2px); }
-
-    .btn-primary {
-      color: #07111c;
-      background: linear-gradient(135deg, var(--accent), #c0dcff);
-      border: none;
-    }
-
-    .btn-secondary {
-      color: var(--text);
-      background: rgba(255,255,255,.04);
-    }
-
-    .btn-gold {
-      color: #161009;
-      background: linear-gradient(135deg, var(--gold), #fff0ba);
-      border: none;
-    }
-
-    .hero-card, .card, .project, .timeline-item, .stat {
-      background: linear-gradient(180deg, var(--panel), var(--panel-2));
-      border: 1px solid var(--line);
-      box-shadow: var(--shadow);
-    }
-
-    .hero-card {
-      border-radius: 28px;
-      padding: 24px;
-    }
-
-    .profile-wrap {
-      display: grid;
-      gap: 16px;
-    }
-
-    .profile-photo {
-      width: 100%;
-      aspect-ratio: 4 / 4.8;
-      overflow: hidden;
-      border-radius: 24px;
-      border: 1px solid var(--line);
-      background: #0b1324;
-    }
-
-    .profile-photo img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center top;
-      display: block;
-      transform: scale(1.02);
-    }
-
-    .profile-note {
-      color: var(--muted);
-      text-align: center;
-      font-size: .94rem;
-    }
-
-    .stats {
-      display: grid;
-      grid-template-columns: repeat(4,1fr);
-      gap: 14px;
-      margin-top: 10px;
-    }
-
-    .stat {
-      border-radius: 20px;
-      padding: 18px;
-      text-align: center;
-      transition: transform .22s ease, border-color .22s ease;
-    }
-
-    .stat:hover {
-      transform: translateY(-4px);
-      border-color: rgba(99,181,255,.3);
-    }
-
-    .stat-number {
-      font-size: 1.6rem;
-      font-weight: 900;
-      margin-bottom: 4px;
-    }
-
-    .stat-label {
-      color: var(--muted);
-      font-size: .92rem;
-    }
-
-    section {
-      padding: 30px 0;
-    }
-
-    .section-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: end;
-      gap: 16px;
-      margin-bottom: 16px;
-    }
-
-    .section-title {
-      margin: 0;
-      font-size: 1.7rem;
-      letter-spacing: -.02em;
-    }
-
-    .section-text {
-      color: var(--muted);
-      margin: 0;
-      max-width: 74ch;
-    }
-
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(2,1fr);
-      gap: 18px;
-    }
-
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(3,1fr);
-      gap: 18px;
-    }
-
-    .card, .project {
-      border-radius: 24px;
-      padding: 22px;
-      transition: transform .22s ease, border-color .22s ease;
-    }
-
-    .card:hover, .project:hover {
-      transform: translateY(-4px);
-      border-color: rgba(99,181,255,.34);
-    }
-
-    .card h3, .project h3 {
-      margin: 0 0 8px;
-      font-size: 1.08rem;
-    }
-
-    .card p, .project p {
-      margin: 0;
-      color: var(--muted);
-    }
-
-    .pill-wrap {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .pill {
-      padding: 10px 14px;
-      border-radius: 999px;
-      border: 1px solid var(--line);
-      background: rgba(255,255,255,.04);
-      color: #deebff;
-      font-size: .95rem;
-    }
-
-    .project-grid {
-      display: grid;
-      grid-template-columns: repeat(2,1fr);
-      gap: 18px;
-    }
-
-    .project-tag {
-      display: inline-block;
-      margin-bottom: 10px;
-      padding: 6px 10px;
-      border-radius: 999px;
-      border: 1px solid var(--line);
-      background: rgba(255,255,255,.05);
-      color: #d7e7ff;
-      font-size: .84rem;
-      font-weight: 700;
-    }
-
-    .project-header {
-      display:flex;
-      justify-content:space-between;
-      gap:12px;
-      align-items:center;
-      flex-wrap:wrap;
-      margin-bottom:6px;
-    }
-
-    .status {
-      display:inline-flex;
-      align-items:center;
-      gap:8px;
-      padding:6px 10px;
-      border-radius:999px;
-      font-size:.84rem;
-      border:1px solid var(--line);
-      background:rgba(255,255,255,.04);
-      color:#dce9ff;
-    }
-
-    .status.completed::before,
-    .status.progress::before {
-      content:"";
-      width:8px; height:8px; border-radius:50%;
-      display:inline-block;
-    }
-
-    .status.completed::before { background: var(--accent-3); }
-    .status.progress::before { background: var(--gold); }
-
-    .gallery {
-      display:grid;
-      grid-template-columns:repeat(3,1fr);
-      gap:12px;
-      margin-top:16px;
-    }
-
-    .gallery figure {
-      margin:0;
-      background:rgba(255,255,255,.03);
-      border:1px solid var(--line);
-      border-radius:16px;
-      overflow:hidden;
-    }
-
-    .gallery img {
-      width:100%;
-      height:220px;
-      object-fit:cover;
-      display:block;
-      transition:transform .25s ease;
-    }
-
-    .gallery figure:hover img {
-      transform:scale(1.04);
-    }
-
-    .gallery figcaption {
-      padding:10px 12px;
-      font-size:.88rem;
-      color:var(--muted);
-    }
-
-    .timeline {
-      display:grid;
-      gap:16px;
-    }
-
-    .timeline-item {
-      position:relative;
-      border-radius:22px;
-      padding:20px 20px 20px 24px;
-    }
-
-    .timeline-item::before {
-      content:"";
-      position:absolute;
-      left:0; top:20px; bottom:20px;
-      width:4px;
-      border-radius:999px;
-      background:linear-gradient(180deg, var(--accent), var(--accent-2));
-    }
-
-    .meta {
-      color:#cbd8f7;
-      font-size:.95rem;
-      margin-bottom:8px;
-      font-weight:700;
-    }
-
-    ul.clean {
-      margin:10px 0 0 18px;
-      padding:0;
-      color:var(--muted);
-    }
-
-    .docs {
-      display:flex;
-      flex-wrap:wrap;
-      gap:12px;
-      margin-top:14px;
-    }
-
-    .doc {
-      flex:1 1 220px;
-      padding:14px;
-      border-radius:16px;
-      background:rgba(255,255,255,.035);
-      border:1px solid var(--line);
-    }
-
-    .doc h4 {
-      margin:0 0 6px;
-      font-size:1rem;
-    }
-
-    .contact-list {
-      display:grid;
-      gap:14px;
-    }
-
-    .contact-item {
-      display:flex;
-      justify-content:space-between;
-      align-items:center;
-      gap:16px;
-      padding:14px 16px;
-      border-radius:16px;
-      background:rgba(255,255,255,.035);
-      border:1px solid var(--line);
-    }
-
-    .contact-label {
-      font-weight:800;
-    }
-
-    .contact-value {
-      color:var(--muted);
-      text-align:right;
-      word-break:break-word;
-    }
-
-    .editable {
-      outline:none;
-      border-bottom:1px dashed rgba(255,217,120,.45);
-    }
-
-    .editable:focus {
-      background:rgba(255,217,120,.06);
-      border-bottom-color:var(--gold);
-    }
-
-    footer {
-      padding:28px 0 48px;
-      text-align:center;
-      color:var(--muted);
-      font-size:.94rem;
-    }
-
-    @media (max-width: 980px) {
-      .hero-grid, .grid-2, .grid-3, .project-grid, .gallery {
-        grid-template-columns:1fr;
-      }
-      .menu { display:none; }
-      .stats { grid-template-columns:1fr 1fr; }
-      .hero { padding-top:44px; }
-      .gallery img { height:260px; }
-    }
-
-    @media (max-width: 560px) {
-      .stats { grid-template-columns:1fr; }
-      .section-head { display:block; }
-    }
-  </style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1c22);--alt:light-dark(#eef4f5,#0f262d);--ink:light-dark(#0f1d22,#e8f1f3);--mut:light-dark(#4a5d63,#9fb4ba);--deep:#0b3b45;--deep2:#082c34;--acc:#ff5a3c;--ok:#1aa37a;--line:light-dark(#d7e3e6,#1f3c44);--card:light-dark(#ffffff,#112a31)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4vw,44px);font-weight:800;letter-spacing:-.02em}
+a{color:inherit}
+img,svg{max-width:100%;display:block}
+.band{padding-block:clamp(48px,7vw,96px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mut);font-size:17px;max-width:62ch;margin:14px 0 0}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-<nav class="nav">
-<div class="container nav-inner">
-<div class="brand">Islam Mohammad Shahidul</div>
-<div class="menu">
-<a href="#about">About</a>
-<a href="#capability">Capability</a>
-<a href="#projects">Projects</a>
-<a href="#documents">Documents</a>
-<a href="#contact">Contact</a>
-</div>
-</div>
-</nav>
-<header class="hero" id="top">
-<div class="container hero-grid">
-<div>
-<div class="badge"><span class="dot"></span> Shahidul's Engineering portfolio</div>
-<h1>Hello, I’m <span class="highlight editable" contenteditable="true">Islam Mohammad Shahidul</span></h1>
-<div class="subtitle editable" contenteditable="true">Smart Security System Engineer | Networking &amp; Cybersecurity Learner</div>
-<p class="lead editable" contenteditable="true">
-          I design, deploy, integrate, and hand over smart security infrastructure across condominium and building environments,
-          with hands-on capability in CCTV, cloud intercom, access control, relay and bypass logic, structured network switching,
-          4G backup design, and real-world site commissioning.
-        </p>
-<div class="hero-actions">
-<a class="btn btn-primary" href="#projects">Explore Projects</a>
-<a class="btn btn-secondary" href="cv.pdf" rel="noopener" target="_blank">Download CV</a>
-<a class="btn btn-gold" href="#documents">Open Documents</a>
-</div>
-<div class="stats">
-<div class="stat">
-<div class="stat-number editable" contenteditable="true">13+</div>
-<div class="stat-label">Years of Experience</div>
-</div>
-<div class="stat">
-<div class="stat-number editable" contenteditable="true">4</div>
-<div class="stat-label">Major Portfolio Projects</div>
-</div>
-<div class="stat">
-<div class="stat-number editable" contenteditable="true">Multi-Block</div>
-<div class="stat-label">System Scale</div>
-</div>
-<div class="stat">
-<div class="stat-number editable" contenteditable="true">CCTV + Intercom</div>
-<div class="stat-label">Core Specialization</div>
-</div>
-</div>
-</div>
-<div class="hero-card">
-<div class="profile-wrap">
-<div class="profile-photo">
-<img alt="Islam Mohammad Shahidul" src="profile_photo.jpg"/>
-</div>
-<div class="profile-note">
-            Real project portfolio built from site deployment images, handover plans, and current project documentation.
-          </div>
-</div>
-</div>
-</div>
+
+<style>
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--deep2) 92%,transparent);backdrop-filter:blur(10px);color:#fff}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:64px;padding-inline:max(5vw,16px);max-width:none}
+.logo{display:flex;align-items:center;gap:10px;font:800 18px Manrope,sans-serif;text-decoration:none;flex:none}
+.logo i{width:34px;height:34px;border-radius:10px;background:var(--acc);display:grid;place-items:center;font-style:normal;font-size:15px}
+nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:10px 12px;border-radius:8px;text-decoration:none;font-size:15px;color:#cfe3e7}
+nav a:hover{background:#ffffff14;color:#fff}
+@media(max-width:700px){header .wrap{flex-wrap:wrap;gap:0;padding-block:8px}nav{margin-left:0;width:100%}}
+</style>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top"><i>S</i>Shahidul</a>
+    <nav aria-label="Sections">
+      <a href="#about">About</a><a href="#capability">Capability</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#case">Case study</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
 </header>
-<main class="container">
-<section id="about">
-<div class="section-head">
-<div>
-<h2 class="section-title">Professional Positioning</h2>
-<p class="section-text">This version presents you as a systems-focused engineer with real project proof, technical breadth, and documentation depth.</p>
-</div>
-</div>
-<div class="grid-2">
-<div class="card">
-<h3>Who I Am</h3>
-<p class="editable" contenteditable="true">
-            I specialize in smart building infrastructure including CCTV deployment, cloud-based intercom systems, access control, emergency release logic, structured network switching, and system handover. My work combines field execution, integration, documentation, and troubleshooting.
-          </p>
-</div>
-<div class="card">
-<h3>Why This Portfolio Is Different</h3>
-<p>
-            This is not only a resume. It demonstrates real engineering work with field images, network-based access systems, equipment placement plans, and handover documents across live residential projects.
-          </p>
-</div>
-</div>
+
+<style>
+#top{background:radial-gradient(1200px 600px at 80% 10%,#145463 0%,var(--deep) 45%,var(--deep2) 100%);color:#fff;padding-top:clamp(36px,6vw,80px)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.tag{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:#ffffff14;font-size:14px;color:#cfe3e7}
+.tag b{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px #1aa37a33}
+#top h1{font-size:clamp(36px,5.2vw,58px);font-weight:800;letter-spacing:-.03em;margin:18px 0 0}
+#top h1 span{display:block;color:#9fd3dd;font-size:.55em;font-weight:700;letter-spacing:-.01em;margin-top:12px}
+#top .lead{color:#cfe3e7}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.b1{background:var(--acc);color:#fff}.b1:hover{background:#ff7255}
+.b2{border-color:#ffffff40;color:#fff}.b2:hover{background:#ffffff14}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(36px,5vw,64px);border-top:1px solid #ffffff22}
+.stats div{padding:22px 16px 0 0}
+.stats strong{display:block;font:800 clamp(26px,3vw,38px) Manrope,sans-serif}
+.stats span{color:#9fbec5;font-size:14px}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.art{max-width:520px;margin:0 auto}}
+@media(max-width:560px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="top" class="band">
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <span class="tag"><b></b>Singapore · Available for system integration roles</span>
+        <h1>Islam Mohammad Shahidul<span>Smart Security System Engineer</span></h1>
+        <p class="lead">I design, deploy and hand over security infrastructure for condominiums and buildings — CCTV, cloud intercom, access control and the network that keeps it all online. Also learning networking and cybersecurity.</p>
+        <div class="ctas">
+          <a class="btn b1" href="cv.pdf">Download CV</a>
+          <a class="btn b2" href="#projects">View projects</a>
+        </div>
+      </div>
+      <div class="art">
+        <svg viewBox="0 0 520 460" role="img" aria-label="Illustration of a condominium tower with a lobby intercom panel, CCTV camera and network cabinet linked together">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d6676"/><stop offset="1" stop-color="#0f4450"/></linearGradient>
+            <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26323a"/><stop offset="1" stop-color="#11181d"/></linearGradient>
+            <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fd0e6"/><stop offset="1" stop-color="#2a8fa6"/></linearGradient>
+          </defs>
+          <!-- far towers -->
+          <rect x="22" y="120" width="80" height="300" rx="4" fill="#13505d" opacity=".55"/>
+          <rect x="420" y="90" width="78" height="330" rx="4" fill="#13505d" opacity=".55"/>
+          <!-- main tower -->
+          <rect x="120" y="30" width="230" height="390" rx="6" fill="url(#g1)"/>
+          <rect x="300" y="30" width="50" height="390" fill="#0c3a44" opacity=".6"/>
+          <rect x="120" y="30" width="230" height="6" fill="#4fb3c6" opacity=".6"/>
+          <g fill="#9fe3ef" opacity=".85" id="win"></g>
+          <!-- lobby -->
+          <rect x="170" y="352" width="130" height="68" rx="4" fill="#0a2e36"/>
+          <rect x="182" y="362" width="50" height="58" fill="#3aa6bc" opacity=".45"/>
+          <rect x="238" y="362" width="50" height="58" fill="#3aa6bc" opacity=".45"/>
+          <!-- ground -->
+          <rect x="0" y="420" width="520" height="40" fill="#072329"/>
+          <ellipse cx="420" cy="430" rx="70" ry="8" fill="#000" opacity=".25"/>
+          <!-- network lines -->
+          <path d="M235 352 V330 H400 V250" fill="none" stroke="#ff5a3c" stroke-width="3" stroke-dasharray="6 6"/>
+          <path d="M335 128 H400 V250" fill="none" stroke="#ff5a3c" stroke-width="3" stroke-dasharray="6 6"/>
+          <path d="M400 330 V360" fill="none" stroke="#ff5a3c" stroke-width="3" stroke-dasharray="6 6"/>
+          <!-- CCTV dome on tower corner -->
+          <g transform="translate(335 112)">
+            <rect x="-6" y="-14" width="22" height="10" rx="2" fill="#dfe8ea"/>
+            <path d="M-12 -4 h34 a17 17 0 0 1 -34 0z" fill="#eef4f5"/>
+            <circle cx="5" cy="4" r="7" fill="#11181d"/><circle cx="7" cy="2" r="2" fill="#5fd0e6"/>
+          </g>
+          <!-- intercom panel (hero object) -->
+          <g transform="translate(372 236)">
+            <ellipse cx="56" cy="194" rx="62" ry="8" fill="#000" opacity=".3"/>
+            <rect x="0" y="0" width="112" height="180" rx="14" fill="url(#g2)"/>
+            <rect x="0" y="0" width="112" height="180" rx="14" fill="none" stroke="#3d4a53" stroke-width="2"/>
+            <circle cx="56" cy="20" r="7" fill="#0b1013"/><circle cx="58" cy="18" r="2.2" fill="#5fd0e6"/>
+            <rect x="12" y="38" width="88" height="70" rx="6" fill="url(#g3)"/>
+            <circle cx="56" cy="64" r="13" fill="#e8f7fa" opacity=".9"/>
+            <path d="M34 100 a22 18 0 0 1 44 0z" fill="#e8f7fa" opacity=".9"/>
+            <rect x="12" y="118" width="88" height="10" rx="5" fill="#1aa37a"/>
+            <g fill="#3b4851"><rect x="14" y="138" width="24" height="14" rx="3"/><rect x="44" y="138" width="24" height="14" rx="3"/><rect x="74" y="138" width="24" height="14" rx="3"/><rect x="14" y="158" width="24" height="14" rx="3"/><rect x="44" y="158" width="24" height="14" rx="3"/><rect x="74" y="158" width="24" height="14" rx="3"/></g>
+          </g>
+          <!-- labels -->
+          <g font-family="Inter,sans-serif" font-size="13" fill="#e8f7fa">
+            <rect x="200" y="94" width="112" height="26" rx="13" fill="#082c34"/><text x="256" y="111" text-anchor="middle">CCTV coverage</text>
+            <rect x="380" y="200" width="98" height="26" rx="13" fill="#082c34"/><text x="429" y="217" text-anchor="middle">Face recognition</text>
+            <rect x="136" y="300" width="118" height="26" rx="13" fill="#082c34"/><text x="195" y="317" text-anchor="middle">MA-LAN + 4G</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+    <div class="stats">
+      <div><strong>13+</strong><span>Years of experience</span></div>
+      <div><strong>12</strong><span>Condo projects delivered</span></div>
+      <div><strong>Multi-block</strong><span>System scale</span></div>
+      <div><strong>CCTV + Intercom</strong><span>Core specialisation</span></div>
+    </div>
+  </div>
 </section>
-<section id="capability">
-<div class="section-head">
-<div>
-<h2 class="section-title">Core Capability</h2>
-<p class="section-text">A rare combination of site engineering, device integration, and network-aware deployment.</p>
-</div>
-</div>
-<div class="grid-3">
-<div class="card">
-<h3>Security &amp; Access</h3>
-<div class="pill-wrap">
-<span class="pill">CCTV</span>
-<span class="pill">Access Control</span>
-<span class="pill">Face Recognition</span>
-<span class="pill">EM Lock</span>
-<span class="pill">Break Glass</span>
-<span class="pill">Bypass Switch</span>
-</div>
-</div>
-<div class="card">
-<h3>Cloud &amp; Intercom</h3>
-<div class="pill-wrap">
-<span class="pill">iCondo</span>
-<span class="pill">Cloud Intercom</span>
-<span class="pill">Mobile App Access</span>
-<span class="pill">Guard Portal</span>
-<span class="pill">Lobby Panels</span>
-<span class="pill">Resident Registration</span>
-</div>
-</div>
-<div class="card">
-<h3>Networking &amp; Handover</h3>
-<div class="pill-wrap">
-<span class="pill">MA-LAN Integration</span>
-<span class="pill">Network Switches</span>
-<span class="pill">4G Backup</span>
-<span class="pill">Structured Cabling</span>
-<span class="pill">Testing &amp; Commissioning</span>
-<span class="pill">Handover Docs</span>
-</div>
-</div>
-</div>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.flow{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.flow li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:center;padding:14px 16px;border-radius:14px;background:var(--alt)}
+.flow i{width:44px;height:44px;border-radius:12px;background:var(--deep);color:#fff;display:grid;place-items:center;font:800 16px Manrope,sans-serif;font-style:normal}
+.flow b{display:block}.flow span{color:var(--mut);font-size:15px}
+.me{display:flex;align-items:center;gap:16px;margin-bottom:24px}
+.me img{width:88px;height:94px;object-fit:cover;border-radius:18px;border:3px solid var(--acc)}
+.me b{display:block;font-family:Manrope,sans-serif;font-size:18px}.me span{color:var(--mut);font-size:14px}
+@media(max-width:820px){.about{grid-template-columns:1fr}}
+</style>
+<section id="about" class="band">
+  <div class="wrap about">
+    <div>
+      <div class="me"><img src="data:image/jpeg;base64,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" alt="Islam Mohammad Shahidul" width="88" height="94"><div><b>Islam Mohammad Shahidul</b><span>Electrical Technician Supervisor · Home Click Pte Ltd</span></div></div>
+      <h2>From first camera to final handover</h2>
+      <p class="lead">Computer networking and systems engineer with 13+ years in system design, network optimisation and secure technology integration across residential, industrial and commercial sites.</p>
+      <p class="lead">Today I lead IP-based security deployments in high-rise developments — cloud intercom, access control and LPR CCTV — through cabling, configuration, T&amp;C and handover.</p>
+    </div>
+    <ol class="flow">
+      <li><i>1</i><div><b>Plan</b><span>Site survey, coverage and placement planning, method statements</span></div></li>
+      <li><i>2</i><div><b>Install</b><span>Panel mounting, cameras, EM locks, cabinets and structured cabling</span></div></li>
+      <li><i>3</i><div><b>Integrate</b><span>Face recognition, break-glass bypass logic, MA-LAN and 4G backup</span></div></li>
+      <li><i>4</i><div><b>Commission &amp; hand over</b><span>Testing, resident registration, documentation and client sign-off</span></div></li>
+    </ol>
+  </div>
 </section>
-<section id="projects">
-<div class="section-head">
-<div>
-<h2 class="section-title">Featured Engineering Projects</h2>
-<p class="section-text">Project sections are structured like a premium systems portfolio: scope, role, result, proof, and documents.</p>
-</div>
-</div>
-<div class="project-grid">
-<div class="project">
-<div class="project-tag">CCTV Infrastructure</div>
-<div class="project-header">
-<h3>Parc Vera – CCTV System Deployment</h3>
-<span class="status completed">Documented</span>
-</div>
-<p>
-            Multi-location CCTV upgrade and placement planning covering basement, level 1, and perimeter/driveway visibility with mapped camera positions, coverage references, NVR grouping, and installation method notes.
-          </p>
-<ul class="clean">
-<li>IP address and NVR-based grouping design</li>
-<li>Coverage planning for driveway, ramps, and lobby-related zones</li>
-<li>Method statement for trunking, cabling reuse, and installation coordination</li>
-</ul>
-<div class="docs">
-<div class="doc">
-<h4>Project PDF</h4>
-<p>Layout, placement plan, camera list, and installation method.</p>
-<a class="btn btn-secondary" href="parc_vera_cctv.pdf" rel="noopener" target="_blank">Open CCTV Plan</a>
-</div>
-</div>
-</div>
-<div class="project">
-<div class="project-tag">Cloud Intercom</div>
-<div class="project-header">
-<h3>The Alps Residences – iCondo Access Deployment</h3>
-<span class="status completed">Planned &amp; Installed</span>
-</div>
-<p>
-            Cloud intercom and access device deployment including FR registration panels, side gates, lobby devices, basement panels, and facility zones with exposed trunking, powerpoint reuse, EM lock / door closer integration, and push-button / break glass planning.
-          </p>
-<ul class="clean">
-<li>Face recognition registration and mobile-app intercom workflow</li>
-<li>Side gate, lobby, basement, gym, tennis court, and function room coverage</li>
-<li>Integration of push button, break glass, EM lock, and door closer logic</li>
-</ul>
-<div class="docs">
-<div class="doc">
-<h4>Project PDF</h4>
-<p>Access device placement, installation notes, and facility layouts.</p>
-<a class="btn btn-secondary" href="alps_access_plan.pdf" rel="noopener" target="_blank">Open Access Plan</a>
-</div>
-</div>
-</div>
-<div class="project">
-<div class="project-tag">Completed Handover</div>
-<div class="project-header">
-<h3>Stratum – Cloud Intercom Handover</h3>
-<span class="status completed">Completed</span>
-</div>
-<p>
-            Completed multi-block handover with MA-LAN network switching, 4G backup router, device-to-switch allocation, bypass arrangements, and PM-issued emergency keys for lobby, perimeter, facility, and smart light related access infrastructure.
-          </p>
-<ul class="clean">
-<li>Installation completion date listed as 12 August 2025</li>
-<li>Network distribution across blocks 80 to 106</li>
-<li>Device abnormality bypass and emergency access readiness</li>
-</ul>
-<div class="docs">
-<div class="doc">
-<h4>Handover PDF</h4>
-<p>Completion matrix with internet, network device, location, and remarks.</p>
-<a class="btn btn-secondary" href="stratum_handover.pdf" rel="noopener" target="_blank">Open Handover</a>
-</div>
-</div>
-</div>
-<div class="project">
-<div class="project-tag">Current Project</div>
-<div class="project-header">
-<h3>Thomson Grand – Current Cloud Intercom Project</h3>
-<span class="status progress">In Progress</span>
-</div>
-<p>
-            Ongoing large-scale deployment with pending completion, involving lobby and service-lift switching, MA-LAN backbone, 4G backup, gym and tennis court facilities, perimeter access points, smart light support, and guard portal integration.
-          </p>
-<ul class="clean">
-<li>Multi-block switching across blocks 11 to 27</li>
-<li>Lobby, service lift, facility, and perimeter integration</li>
-<li>Ongoing live project suitable for “current work” portfolio positioning</li>
-</ul>
-<div class="docs">
-<div class="doc">
-<h4>Current Plan PDF</h4>
-<p>Project plan with switching, device coverage, and pending status.</p>
-<a class="btn btn-secondary" href="thomson_grand_plan.pdf" rel="noopener" target="_blank">Open Current Plan</a>
-</div>
-</div>
-</div>
-</div>
+
+<style>
+#capability{background:var(--alt)}
+.caps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.cap{background:var(--card);border-radius:20px;padding:26px;border:1px solid var(--line)}
+.cap svg{width:48px;height:48px;margin-bottom:16px}
+.cap h3{font-size:21px;font-weight:800}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{font-size:14px;padding:6px 12px;border-radius:999px;background:var(--alt);border:1px solid var(--line)}
+@media(max-width:900px){.caps{grid-template-columns:1fr}}
+</style>
+<section id="capability" class="band">
+  <div class="wrap">
+    <h2>Capability</h2>
+    <p class="lead">Three areas I deliver end to end, from hardware on the wall to the network behind it.</p>
+    <div class="caps" id="caps"></div>
+  </div>
 </section>
-<section>
-<div class="section-head">
-<div>
-<h2 class="section-title">Real Site Gallery</h2>
-<p class="section-text">Selected images chosen for clarity, system variety, and recruiter impact.</p>
-</div>
-</div>
-<div class="gallery">
-<figure>
-<img alt="Profile Photo" src="Profile.jpg"/>
-<figcaption>My profile image</figcaption>
-</figure>
-<figure>
-<figure>
-</figure>    
-<img alt="Cloud intercom entrance panel" src="scanqr_entry.jpg"/>
-<figcaption>Smart entrance panel deployment at live access point.</figcaption>
-</figure>
-<figure>
-<img alt="Lobby smart intercom entry" src="lobby_entry.jpg"/>
-<figcaption>Lobby entrance integration showing real front-end deployment.</figcaption>
-</figure>
-<figure>
-<!-- Emergency Release Gallery -->
-</figure>
-<figure>
-<img alt="Control panel cabinet" src="intercom_panel_2.jpg"/>
-<figcaption>Multi-board control cabinet with network and device terminations.</figcaption>
-</figure>
-<figure>
-<img alt="Project equipment room" src="site_room.jpg"/>
-<figcaption>Equipment room environment showing installed field hardware.</figcaption>
-</figure>
-<figure>
-<img alt="Structured network box" src="network_box.jpg"/>
-<figcaption>Neat switching and power organization inside junction enclosure.</figcaption>
-</figure>
-</div>
+
+<style>
+.projs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:36px}
+.pj{border:1px solid var(--line);border-radius:20px;padding:26px;background:var(--card);display:flex;flex-direction:column;gap:12px}
+.pj header{all:unset;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:start}
+.pj .role{display:inline-block;font-size:13px;font-weight:600;color:var(--acc);margin-bottom:4px}
+.pj h3{font-size:24px;font-weight:800}
+.pj small{display:block;color:var(--mut);font-size:14px;margin-top:6px}
+.st{font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px;white-space:nowrap}
+.st.done{background:#1aa37a22;color:#118060}.st.live{background:#ff5a3c22;color:#d8401f}.st.doc{background:#0b3b4522;color:var(--ink)}
+.pf{display:flex;flex-wrap:wrap;gap:10px}.pf span{display:flex;flex-direction:column;padding:10px 14px;border-radius:12px;background:var(--alt);font-size:13px;color:var(--mut)}.pf b{font:800 22px Manrope,sans-serif;color:var(--acc)}
+.pj ul{margin:0;padding-left:20px;color:var(--mut)}
+.pj ul li{margin:4px 0}
+.pj .meter{height:8px;border-radius:8px;background:var(--alt);overflow:hidden}
+.pj .meter b{display:block;height:100%;background:var(--acc)}
+.pj a.more{margin-top:auto;font-weight:600;color:var(--acc);text-decoration:none}
+:root[data-theme=dark] .st.done{color:#4fd1a5}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .st.done{color:#4fd1a5}}
+@media(max-width:820px){.projs{grid-template-columns:1fr}}
+@media(max-width:820px){.projs{grid-template-columns:1fr}.led{grid-template-columns:1fr}}
+</style>
+<section id="projects" class="band">
+  <div class="wrap">
+    <h2>12 condo projects, all handed over</h2>
+    <p class="lead">Cloud intercom, face-recognition access and network deployments across Singapore — most recent first. Figures are taken from the installation schedules.</p>
+    <div class="projs" id="projs"></div>
+  </div>
 </section>
-<section>
-<div class="section-head">
-<div>
-<h2 class="section-title">Project Case Study – Smart Intercom &amp; Access Control</h2>
-<p class="section-text">A more premium presentation of your role and engineering value.</p>
-</div>
-</div>
-<div class="grid-2">
-<div class="card">
-<h3>My Role</h3>
-<ul class="clean">
-<li>Installation and termination of network and control components</li>
-<li>Panel mounting, trunking route planning, and site coordination</li>
-<li>Integration of FR, EM lock, break glass, push button, and door logic</li>
-<li>Testing, troubleshooting, and preparation for handover</li>
-</ul>
-</div>
-<div class="card">
-<h3>What This Demonstrates</h3>
-<ul class="clean">
-<li>Real execution of cloud-based building access systems</li>
-<li>Understanding of device dependencies and network architecture</li>
-<li>Ability to handle both technical detail and system-wide coordination</li>
-<li>Strong fit for senior technician, project engineer, and system integrator roles</li>
-</ul>
-</div>
-</div>
+
+<style>
+#experience{background:var(--alt)}
+.tl{margin:36px 0 0;padding:0;list-style:none;display:grid;gap:14px}
+.tl>li{display:grid;grid-template-columns:170px minmax(0,1fr);gap:24px;padding:22px 24px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.tl>li.now{border-color:var(--acc)}
+.tl time{font-weight:600;color:var(--mut);font-size:15px}
+.tl>li.now time{color:var(--acc)}
+.tl h3{font-size:20px;font-weight:800}
+.tl small{display:block;color:var(--mut);font-size:15px;margin:4px 0 8px}
+.tl ul{margin:0;padding-left:20px;color:var(--mut);font-size:15px}
+.yrs{display:flex;height:12px;border-radius:12px;overflow:hidden;margin-top:28px;gap:3px}
+.yrs b{background:var(--deep);opacity:.35}.yrs b.now{background:var(--acc);opacity:1}
+.yl{display:flex;justify-content:space-between;color:var(--mut);font-size:13px;margin-top:6px}
+@media(max-width:700px){.tl>li{grid-template-columns:1fr;gap:6px}}
+</style>
+<section id="experience" class="band">
+  <div class="wrap">
+    <h2>13+ years across seven roles</h2>
+    <p class="lead">From site team leader to supervisor — security systems, networks and handover across Singapore.</p>
+    <div class="yrs" id="yrs" aria-hidden="true"></div>
+    <div class="yl"><span>2012</span><span>Today</span></div>
+    <ol class="tl" id="tl"></ol>
+  </div>
 </section>
-<section id="documents">
-<div class="section-head">
-<div>
-<h2 class="section-title">Project Documents</h2>
-<p class="section-text">These supporting files strengthen the portfolio by adding formal drawings, plans, and handover evidence.</p>
-</div>
-</div>
-<div class="grid-2">
-<div class="card">
-<h3>Available PDFs</h3>
-<div class="docs">
-<div class="doc">
-<h4>Parc Vera CCTV</h4>
-<a class="btn btn-secondary" href="parc_vera_cctv.pdf" rel="noopener" target="_blank">Open PDF</a>
-</div>
-<div class="doc">
-<h4>The Alps Access Plan</h4>
-<a class="btn btn-secondary" href="alps_access_plan.pdf" rel="noopener" target="_blank">Open PDF</a>
-</div>
-<div class="doc">
-<h4>Stratum Handover</h4>
-<a class="btn btn-secondary" href="stratum_handover.pdf" rel="noopener" target="_blank">Open PDF</a>
-</div>
-<div class="doc">
-<h4>Thomson Grand</h4>
-<a class="btn btn-secondary" href="thomson_grand_plan.pdf" rel="noopener" target="_blank">Open PDF</a>
-</div>
-</div>
-</div>
-<div class="card">
-<h3>Future Updates</h3>
-<p class="editable" contenteditable="true">
-            add future projects, more handover files, additional site images, client references, or live project status updates. This portfolio is designed to stay current as your experience grows.
-          </p>
-</div>
-</div>
+
+<style>
+.edu{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:36px}
+.ed{display:grid;gap:12px}
+.ed div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:baseline;padding:18px 20px;border-radius:16px;border:1px solid var(--line);background:var(--card)}
+.ed div.now{border-color:var(--acc)}
+.ed b{font-family:Manrope,sans-serif;font-size:17px}
+.ed em{font-style:normal;font-weight:600;color:var(--mut);font-size:14px;white-space:nowrap}
+.ed div.now em{color:var(--acc)}
+.ed span{grid-column:1/-1;color:var(--mut);font-size:15px}
+.certs{padding:26px;border-radius:20px;background:var(--deep);color:#fff}
+.certs h3{font-size:21px;font-weight:800;margin-bottom:14px}
+.certs ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.certs li{padding:12px 14px;border-radius:12px;background:#ffffff12}
+.certs li b{display:block}.certs li span{color:#b9d3d9;font-size:14px}
+@media(max-width:820px){.edu{grid-template-columns:1fr}.ed div{grid-template-columns:1fr}}
+</style>
+<section id="education" class="band">
+  <div class="wrap">
+    <h2>Education &amp; certifications</h2>
+    <p class="lead">Building on field experience with formal study in networking and digital security.</p>
+    <div class="edu">
+      <div class="ed" id="ed"></div>
+      <div class="certs">
+        <h3>Certifications &amp; tools</h3>
+        <ul>
+          <li><b>Advanced Certificate in Workplace Safety and Health</b><span>WSH Level B</span></li>
+          <li><b>Cisco Packet Tracer</b><span>Network design and simulation</span></li>
+          <li><b>AutoCAD 2D</b><span>Layouts and as-built drawings</span></li>
+          <li><b>Microsoft Office Suite &amp; Microsoft Project</b><span>Documentation and project scheduling</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
 </section>
-<section id="contact">
-<div class="section-head">
-<div>
-<h2 class="section-title">Contact</h2>
-<p class="section-text">Ready for recruiters, employers, and project opportunities.</p>
-</div>
-</div>
-<div class="card">
-<div class="contact-list">
-<div class="contact-item">
-<div class="contact-label">Email</div>
-<div class="contact-value"><a href="mailto:Ucsuman478@gmail.com">Ucsuman478@gmail.com</a></div>
-</div>
-<div class="contact-item">
-<div class="contact-label">Phone</div>
-<div class="contact-value"><a href="tel:+6581102542">+65 8110 2542</a></div>
-</div>
-<div class="contact-item">
-<div class="contact-label">LinkedIn</div>
-<div class="contact-value">linkedin.com/in/shahidul478</div>
-</div>
-<div class="contact-item">
-<div class="contact-label">GitHub</div>
-<div class="contact-value">github.com/ucsuman478</div>
-</div>
-<div class="contact-item">
-<div class="contact-label">Location</div>
-<div class="contact-value">Singapore</div>
-</div>
-</div>
-</div>
+
+<style>
+#case{background:var(--deep);color:#fff}
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px)}
+#case .lead{color:#cfe3e7}
+.steps{display:grid;gap:0;margin:0;padding:0;list-style:none;border-left:2px solid #ffffff2a}
+.steps li{position:relative;padding:0 0 22px 26px}
+.steps li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--acc)}
+.steps b{display:block;font-family:Manrope,sans-serif;font-size:18px}
+.steps span{color:#b9d3d9;font-size:15px}
+.fit{margin-top:22px;padding:18px 20px;border-radius:14px;background:#ffffff12}
+@media(max-width:820px){.case{grid-template-columns:1fr}}
+</style>
+<section id="case" class="band">
+  <div class="wrap case">
+    <div>
+      <h2>Case study: smart intercom &amp; access control</h2>
+      <p class="lead">A full lobby-to-gate access system — cloud intercom panels with face recognition, tied into EM locks and break-glass emergency release.</p>
+      <div class="fit">This work shows I can own a system from installation through handover — the scope expected of a senior technician or system integrator.</div>
+    </div>
+    <ol class="steps">
+      <li><b>Installation &amp; panel mounting</b><span>Lobby, gate, basement and facility entry panels mounted and wired.</span></li>
+      <li><b>Face recognition integration</b><span>FR readers linked to the cloud intercom platform and resident registration.</span></li>
+      <li><b>EM lock &amp; break-glass logic</b><span>Door release wiring with emergency bypass so exits fail safe.</span></li>
+      <li><b>Testing</b><span>Every door, panel and release path checked before sign-off.</span></li>
+      <li><b>Handover</b><span>Documentation and walkthrough delivered to the client and management.</span></li>
+    </ol>
+  </div>
 </section>
-</main>
-<footer>
-    © <span id="year"></span> Islam Mohammad Shahidul. Ultra Premium Portfolio.
-  </footer>
+
+<style>
+.gal{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,24%);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin-top:32px}
+.gal figure{margin:0;scroll-snap-align:start}
+.gal .ph{aspect-ratio:3/4;border-radius:16px;overflow:hidden;background:var(--deep2)}
+.gal .ph img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{margin-top:10px;font-size:15px;color:var(--mut)}
+.gh{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.arr{display:flex;gap:8px}
+.arr button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+.arr button:focus-visible{outline:3px solid var(--acc)}
+.note{font-size:13px;color:var(--mut);margin-top:10px}
+@media(max-width:600px){.gal{grid-auto-columns:84%}}
+</style>
+<section id="gallery" class="band">
+  <div class="wrap">
+    <div class="gh">
+      <div><h2>From the field</h2><p class="lead">Face-recognition panels, emergency release and bypass hardware from my installations.</p></div>
+      <div class="arr"><button id="prev" aria-label="Previous photo">‹</button><button id="next" aria-label="Next photo">›</button></div>
+    </div>
+    <div class="gal" id="gal" tabindex="0" aria-label="Site photo gallery"></div>
+  </div>
+</section>
+
+<style>
+#contact{background:var(--deep2);color:#fff}
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+#contact .lead{color:#cfe3e7}
+.links{display:grid;gap:10px}
+.links a,.links div{display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap;padding:16px 20px;border-radius:14px;background:#ffffff10;text-decoration:none}
+.links a:hover{background:#ffffff1c}
+.links small{color:#9fbec5;font-size:14px}
+.links b{font-weight:600;overflow-wrap:anywhere}
+footer{background:var(--deep2);color:#8fb0b8;font-size:14px;border-top:1px solid #ffffff1a;padding:22px max(5vw,16px);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:820px){.ct{grid-template-columns:1fr}}
+</style>
+<section id="contact" class="band">
+  <div class="wrap ct">
+    <div>
+      <h2>Let's secure your next building</h2>
+      <p class="lead">Open to system integrator and senior technician roles, and to condo security projects across Singapore.</p>
+      <div class="ctas"><a class="btn b1" href="mailto:Ucsuman478@gmail.com">Email me</a></div>
+    </div>
+    <div class="links">
+      <a href="mailto:Ucsuman478@gmail.com"><small>Email</small><b>Ucsuman478@gmail.com</b></a>
+      <a href="tel:+6581102542"><small>Phone</small><b>+65 8110 2542</b></a>
+      <a href="https://www.linkedin.com/in/shahidul478"><small>LinkedIn</small><b>linkedin.com/in/shahidul478</b></a>
+      <a href="https://github.com/ucsuman478"><small>GitHub</small><b>github.com/ucsuman478</b></a>
+      <div><small>Location</small><b>Singapore</b></div>
+    </div>
+  </div>
+</section>
+<footer><span>© <span id="yr"></span> Islam Mohammad Shahidul</span><span>shahidulengineer.com</span></footer>
+
 <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
+{
+const ic={
+ cam:'<svg viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#0b3b45"/><rect x="10" y="16" width="22" height="14" rx="3" fill="#e8f7fa"/><path d="M32 20l8-4v14l-8-4z" fill="#ff5a3c"/><circle cx="21" cy="23" r="4" fill="#0b3b45"/></svg>',
+ cloud:'<svg viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#0b3b45"/><path d="M15 31a6 6 0 0 1 1-12 9 9 0 0 1 17 2 5 5 0 0 1 0 10z" fill="#e8f7fa"/><circle cx="24" cy="26" r="3" fill="#ff5a3c"/></svg>',
+ net:'<svg viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#0b3b45"/><rect x="10" y="14" width="28" height="9" rx="2" fill="#e8f7fa"/><rect x="10" y="26" width="28" height="9" rx="2" fill="#e8f7fa"/><g fill="#ff5a3c"><circle cx="15" cy="18.5" r="1.8"/><circle cx="20" cy="18.5" r="1.8"/><circle cx="15" cy="30.5" r="1.8"/></g></svg>'
+};
+const caps=[
+ {i:'cam',t:'Security & access',d:['CCTV & NVR','LPR cameras','Alarms','Face recognition','EM locks','Break-glass bypass','Coverage planning']},
+ {i:'cloud',t:'Cloud & intercom',d:['iCondo cloud intercom','Mobile app','Guard portal','Lobby panels','Resident registration','Data privacy in cloud integration']},
+ {i:'net',t:'Networks, systems & handover',d:['Windows/Linux systems','Server virtualisation','OS hardening & patching','MA-LAN & switches','4G backup','Structured cabling','T&C and as-built reports','AutoCAD 2D','MS Project']}
+];
+document.getElementById('caps').innerHTML=caps.map(c=>`<div class="cap">${ic[c.i]}<h3>${c.t}</h3><div class="chips">${c.d.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
+
+const projs=[
+ {n:'The Orchard Residences',r:'Project lead',k:'26 Oct – 4 Nov 2026',s:'done',l:'Handed over',f:[['Lobbies','3'],['Lifts with QR','5'],['Days','8']],p:['Lobby and lift video call panels with face recognition at North and South lobbies','In-lift QR readers, plus FR at business centre, wine room, gym, guardhouse gate and L2 main lobby','Re-termination and removal of old card readers; old in-unit network cables removed','Post-installation fire alarm joint inspection before handover']},
+ {n:'Parc Olympia',r:'Project lead',k:'11 – 21 Aug 2026',s:'done',l:'Handed over',f:[['Blocks','8'],['Lift lobbies','16'],['Lift panels','32']],p:['Two lift lobbies per block across Blocks 50 to 66, each with in-lift FR and lift modules','In-unit installation block by block, with balance orders on the final day','Gym, function room and tennis court access; side gates decommissioned','Led the main team, with a second team assisting on split days']},
+ {n:'The Riverbank @ Fernvale',r:'Project lead',k:'26 – 30 Jun 2026',s:'done',l:'Handed over',f:[['Teams','4'],['Days','3']],p:['Floating clubhouse and Adventure Cove facilities — entertainment, reading and function rooms, tennis and multi-purpose courts','Side gates and front gate cut over, with old readers decommissioned','Block 11 in-unit installation followed by mass in-unit rollout and touch-up','Coordinated four installation teams across two crews']},
+ {n:'The Riverplace',r:'Project lead',k:'Layout endorsed Mar 2026',s:'done',l:'Handed over',f:[['Lobbies','4'],['Network','MA LAN']],p:['Equipment placement plan for lobby access panels, endorsed by management before installation','Network taken from the MA office LAN','Curved lobby columns flattened so panels mount flush','Existing wiring reused to cut cabling time']},
+ {n:'Costa Del Sol',r:'Project lead',k:'16 Mar – 10 Apr 2026',s:'done',l:'Handed over',f:[['Blocks','7'],['Duration','4 weeks']],p:['Lobby and lift access for every stack in Blocks 68 to 82 — FR panels and in-lift QR readers','Riser prep and in-unit installation for every stack, plus lift motor room cabling','Bayshore Gate and ECP Gate with floor and wall hacking; gym, MPH and MA office','Tennis courts 1 to 3 with FR and smart lighting']},
+ {n:'The Amore',r:'Project lead',k:'3 – 13 Feb 2026',s:'done',l:'Handed over',f:[['Blocks','6'],['Phases','2']],p:['Pre-installation works, then launch block by block: 55/55A, 53/53A and 57/57A','New iCondo video call panels at the lift lobbies','Facilities and perimeter gates on the final two days','Cut-over from the old telephony intercom and access cards to the cloud system']},
+ {r:'Installation & handover',doc:1,n:'The Alps Residences',k:'iCondo face-recognition access · 8 – 22 Dec 2025',s:'done',l:'Handed over',f:[['Blocks','9'],['FR panels','60'],['Lobby doors','51']],p:['Face recognition on every lobby door across Blocks 101 to 117','Rolled out in three waves over two weeks','Gym, function room, tennis court, four side gates and the BBQ pit area','Old parallel card reader removed at the guardhouse side gate']},
+ {r:'Installation & handover',doc:1,n:'Parc Vera',k:'CCTV & iCondo access · 12 – 20 Nov 2025',s:'done',l:'Handed over',f:[['Blocks','7'],['FR panels','27'],['QR readers','13']],p:['Guard portal plus FR and QR readers for Blocks 2A, 2B, 6, 8, 10A, 10B and 10C','Gym, reading room and tennis court, then front, side and back gates','Earlier CCTV upgrade: NVR grouping, coverage planning and method statement for basement, L1 and perimeter']},
+ {r:'Installation & handover',doc:1,n:'Stratum',k:'Cloud intercom & network handover · Completed 12 Aug 2025',s:'done',l:'Handed over',f:[['Blocks','14'],['Network switches','18'],['Backup','4G router']],p:['A network switch in every block riser, daisy-chained over the MA LAN from Blk 80 to Blk 106','iCondo backup router on 4G at Blk 98, with the tennis court on its own 4G link','FR at lobby doors, drop-off and side gates, bus stop gate, bin centre, gym and tennis court','Lock bypass switches at every panel, with break-glass pin and bypass keys handed to the PM']},
+ {r:'Installation & handover',doc:1,n:'Thomson Grand',k:'Cloud intercom · Multi-block deployment',s:'done',l:'Handed over',f:[['Blocks','11 – 27']],p:['Cloud intercom and access devices across Blocks 11 to 27','Completed and handed over to management']},
+ {n:'Vue 8 Residence',r:'Project lead',k:'iCondo cloud intercom & access',s:'done',l:'Handed over',f:[],p:['Led on-site delivery of the cloud intercom and access-control rollout','Completed and handed over to management']},
+ {n:'1 King Albert Park',r:'Project lead',k:'iCondo cloud intercom & access',s:'done',l:'Handed over',f:[],p:['Led on-site delivery of the cloud intercom and access-control rollout','Completed and handed over to management']}
+];
+document.getElementById('projs').innerHTML=projs.map(p=>`<article class="pj"><header><div><span class="role">${p.r}</span><h3>${p.n}</h3><small>${p.k}</small></div><span class="st ${p.s}">${p.l}</span></header>${p.f.length?`<div class="pf">${p.f.map(k=>`<span><b>${k[1]}</b>${k[0]}</span>`).join('')}</div>`:''}<ul>${p.p.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
+
+const jobs=[
+ {r:'Electrical Technician Supervisor',c:'Home Click Pte Ltd',t:'Jan 2025 – Present',a:2025,b:2026.9,now:1,p:['Lead IP-based security deployments across high-rise developments — cloud intercom, access control and LPR CCTV','Coordinate structured cabling, system configuration and the full T&C lifecycle','Keep documentation, troubleshoot on site and ensure system uptime and data-privacy compliance']},
+ {r:'Technical Support Engineer',c:'Techtune Engineering Pte Ltd',t:'May 2023 – Dec 2023',a:2023.4,b:2023.95,p:['Supported CCTV, NVR, routers and wireless systems','Preventive maintenance, upgrades, end-user training and integration']},
+ {r:'Project Engineer',c:'ISS Asia Pacific Pte Ltd',t:'May 2021 – Jan 2023',a:2021.4,b:2023.05,p:['VM environments, OS patching and network hardening','Integrated surveillance and access systems to client SLAs']},
+ {r:'Technical Support Engineer',c:'TNP Engineering Pte Ltd',t:'Jan 2018 – Apr 2021',a:2018,b:2021.3,p:['Led support for multi-vendor systems with minimum downtime','Commissioning, testing and documented handover']},
+ {r:'Site Coordinator',c:'KCE Engineering Pte Ltd',t:'Sep 2016 – Dec 2017',a:2016.7,b:2017.95,p:['Structured wiring and electrical works on industrial sites','Site inspections to CP5 standards']},
+ {r:'Technical Support Engineer',c:'Wen Hong Services Pte Ltd',t:'Jul 2013 – Aug 2016',a:2013.5,b:2016.6,p:['Installed and supported integrated surveillance networks','System testing and client technical briefings']},
+ {r:'Site Team Leader',c:'Chinco Alarm Pte Ltd',t:'Jan 2012 – May 2013',a:2012,b:2013.4,p:['Coordinated CCTV, alarm and intercom installations','Trained junior staff and monitored site work']}
+];
+document.getElementById('tl').innerHTML=jobs.map(j=>`<li class="${j.now?'now':''}"><time>${j.t}</time><div><h3>${j.r}</h3><small>${j.c}</small><ul>${j.p.map(x=>`<li>${x}</li>`).join('')}</ul></div></li>`).join('');
+document.getElementById('yrs').innerHTML=jobs.slice().reverse().map(j=>`<b class="${j.now?'now':''}" style="flex:${(j.b-j.a).toFixed(2)}"></b>`).join('');
+
+const ed=[
+ {t:'Bachelor of Computer Science (Digital Security System)',s:'Singapore Institute of Management – University of Wollongong',y:'Expected 2027',now:1},
+ {t:'Diploma in Engineering (Computer Networking & Systems)',s:'Singapore Polytechnic',y:'2024'},
+ {t:'Diploma in Infocom Technology',s:'PSB Academy',y:'2021'},
+ {t:'Higher Secondary Certificate',s:'Kulgaon City Corp. College',y:'2010'}
+];
+document.getElementById('ed').innerHTML=ed.map(e=>`<div class="${e.now?'now':''}"><b>${e.t}</b><em>${e.y}</em><span>${e.s}</span></div>`).join('');
+
+
+const gal=[
+ {f:'fr-lobby-gate.jpg',c:'Face-recognition panel at a lobby gate'},
+ {f:'fr-lift-lobby.jpg',c:'FR panel at a lift lobby entrance'},
+ {f:'contactless-release.jpg',c:'Contactless exit button with emergency break glass'},
+ {f:'em-lock-bypass.jpg',c:'EM lock bypass switches for lobby and service lift doors'},
+ {f:'icondo-bypass-switch.jpg',c:'Key bypass switch for device faults'},
+ {f:'fr-side-entrance.jpg',c:'FR panel installed beside a side entrance gate'}
+];
+const g=document.getElementById('gal');
+g.innerHTML=gal.map(x=>`<figure><div class="ph"><img src="images/${x.f}" alt="${x.c}" loading="lazy"></div><figcaption>${x.c}</figcaption></figure>`).join('');
+const step=d=>{const w=g.querySelector('figure').offsetWidth+16;g.scrollBy({left:d*w,behavior:'smooth'})};
+document.getElementById('prev').addEventListener('click',()=>step(-1));
+document.getElementById('next').addEventListener('click',()=>step(1));
+g.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+
+
+const w=document.getElementById('win');let s='';
+for(let r=0;r<9;r++)for(let c=0;c<5;c++){if((r*7+c*3)%5===0)continue;s+=`<rect x="${136+c*34}" y="${52+r*32}" width="20" height="18" rx="2"${(r+c)%4===0?' fill="#ffd9a8"':''}/>`}
+w.innerHTML=s;
+document.getElementById('yr').textContent=new Date().getFullYear();
+}
+</script>
 </body>
 </html>
