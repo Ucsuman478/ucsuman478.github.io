@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shahidul engineer portfolio</title>
-<meta name="claude:search" content="A one-page personal portfolio website for a smart security system engineer. Visitors browse condominium security projects, work history, education, capabilities, a site gallery, handover documents and contact details. It has a deep petrol-blue hero with an illustrated condo tower, intercom panel and CCTV camera, then clean white sections with status-tagged project cards. Also called a resume site, CV website or engineer portfolio.">
+<meta name="claude:search" content="A one-page personal portfolio website for a smart security system engineer. Visitors browse condominium security projects, work history, education, capabilities, a equipment illustrations, handover documents and contact details. It has a deep petrol-blue hero with an illustrated condo tower, intercom panel and CCTV camera, then clean white sections with status-tagged project cards. Also called a resume site, CV website or engineer portfolio.">
 <meta name="description" content="Islam Mohammad Shahidul — Smart Security System Engineer in Singapore. CCTV, cloud intercom, access control and network handover for condominiums.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -43,7 +43,7 @@ nav a:hover{background:#ffffff14;color:#fff}
   <div class="wrap">
     <a class="logo" href="#top"><i>S</i>Shahidul</a>
     <nav aria-label="Sections">
-      <a href="#about">About</a><a href="#capability">Capability</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#case">Case study</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+      <a href="#about">About</a><a href="#capability">Capability</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#case">Case study</a><a href="#gallery">Systems</a><a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
@@ -307,7 +307,7 @@ nav a:hover{background:#ffffff14;color:#fff}
 .gal{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,24%);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin-top:32px}
 .gal figure{margin:0;scroll-snap-align:start}
 .gal .ph{aspect-ratio:3/4;border-radius:16px;overflow:hidden;background:var(--deep2)}
-.gal .ph img{width:100%;height:100%;object-fit:cover}
+.gal .ph svg{width:100%;height:100%}
 .gal figcaption{margin-top:10px;font-size:15px;color:var(--mut)}
 .gh{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
 .arr{display:flex;gap:8px}
@@ -319,10 +319,10 @@ nav a:hover{background:#ffffff14;color:#fff}
 <section id="gallery" class="band">
   <div class="wrap">
     <div class="gh">
-      <div><h2>From the field</h2><p class="lead">Face-recognition panels, emergency release and bypass hardware from my installations.</p></div>
+      <div><h2>Systems I install</h2><p class="lead">The equipment behind a modern condo access system, from the lobby panel to the network behind it.</p></div>
       <div class="arr"><button id="prev" aria-label="Previous photo">‹</button><button id="next" aria-label="Next photo">›</button></div>
     </div>
-    <div class="gal" id="gal" tabindex="0" aria-label="Site photo gallery"></div>
+    <div class="gal" id="gal" tabindex="0" aria-label="Systems I install"></div>
   </div>
 </section>
 
@@ -407,16 +407,17 @@ const ed=[
 document.getElementById('ed').innerHTML=ed.map(e=>`<div class="${e.now?'now':''}"><b>${e.t}</b><em>${e.y}</em><span>${e.s}</span></div>`).join('');
 
 
+const sc=b=>`<svg viewBox="0 0 300 400" role="img" aria-hidden="true"><defs><linearGradient id="wl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f0f1"/><stop offset="1" stop-color="#cfdcdf"/></linearGradient></defs><rect width="300" height="400" fill="url(#wl)"/><rect y="330" width="300" height="70" fill="#b9c9cd"/>${b}</svg>`;
 const gal=[
- {f:'fr-lobby-gate.jpg',c:'Face-recognition panel at a lobby gate'},
- {f:'fr-lift-lobby.jpg',c:'FR panel at a lift lobby entrance'},
- {f:'contactless-release.jpg',c:'Contactless exit button with emergency break glass'},
- {f:'em-lock-bypass.jpg',c:'EM lock bypass switches for lobby and service lift doors'},
- {f:'icondo-bypass-switch.jpg',c:'Key bypass switch for device faults'},
- {f:'fr-side-entrance.jpg',c:'FR panel installed beside a side entrance gate'}
+ {c:'Face-recognition access panel',b:'<ellipse cx="150" cy="338" rx="70" ry="8" fill="#000" opacity=".12"/><rect x="95" y="70" width="110" height="230" rx="16" fill="#1c262d"/><rect x="95" y="70" width="110" height="230" rx="16" fill="none" stroke="#3d4a53" stroke-width="3"/><circle cx="150" cy="96" r="8" fill="#0b1013"/><circle cx="152" cy="94" r="2.5" fill="#5fd0e6"/><rect x="108" y="116" width="84" height="110" rx="8" fill="#2a8fa6"/><circle cx="150" cy="158" r="18" fill="#e8f7fa" opacity=".9"/><path d="M122 214a28 22 0 0 1 56 0z" fill="#e8f7fa" opacity=".9"/><rect x="110" y="240" width="80" height="10" rx="5" fill="#1aa37a"/><rect x="124" y="262" width="52" height="24" rx="4" fill="#2c3840"/>'},
+ {c:'Video call panel for lobby intercom',b:'<rect x="80" y="60" width="140" height="250" rx="14" fill="#2a343b"/><rect x="94" y="78" width="112" height="80" rx="6" fill="#3fb4cc"/><circle cx="150" cy="176" r="7" fill="#0b1013"/><g fill="#45525b">'+[0,1,2,3].map(r=>[0,1,2].map(c=>`<rect x="${100+c*34}" y="${196+r*26}" width="28" height="20" rx="4"/>`).join('')).join('')+'</g>'},
+ {c:'QR and card reader for lifts and doors',b:'<rect x="105" y="100" width="90" height="170" rx="12" fill="#f4f7f8" stroke="#9fb0b5" stroke-width="3"/><rect x="122" y="122" width="56" height="56" rx="6" fill="#1c262d"/><g fill="#f4f7f8"><rect x="128" y="128" width="16" height="16"/><rect x="156" y="128" width="16" height="16"/><rect x="128" y="156" width="16" height="16"/><rect x="152" y="152" width="8" height="8"/><rect x="164" y="164" width="8" height="8"/></g><path d="M130 214a28 28 0 0 1 40 0M138 226a16 16 0 0 1 24 0" fill="none" stroke="#2a8fa6" stroke-width="5" stroke-linecap="round"/><circle cx="150" cy="244" r="4" fill="#1aa37a"/>'},
+ {c:'Network switch with 4G backup router',b:'<rect x="50" y="120" width="200" height="46" rx="6" fill="#26323a"/><g fill="#3fb4cc">'+[0,1,2,3,4,5,6,7].map(i=>`<rect x="${64+i*18}" y="134" width="12" height="12" rx="2"/>`).join('')+'</g><circle cx="226" cy="140" r="4" fill="#1aa37a"/><rect x="80" y="200" width="140" height="56" rx="10" fill="#f4f7f8" stroke="#9fb0b5" stroke-width="3"/><path d="M110 200v-34M190 200v-34" stroke="#26323a" stroke-width="5" stroke-linecap="round"/><g fill="#1aa37a"><circle cx="118" cy="228" r="4"/><circle cx="134" cy="228" r="4"/></g><g stroke="#e2492c" stroke-width="3" fill="none"><path d="M100 166c0 30 -20 40 -30 150M150 166v150M200 166c0 30 20 40 30 150"/></g>'},
+ {c:'Electromagnetic door lock',b:'<rect x="40" y="60" width="220" height="270" fill="#8a6a4a"/><rect x="40" y="60" width="220" height="16" fill="#6e533a"/><rect x="70" y="82" width="160" height="34" rx="4" fill="#c9d2d5" stroke="#8a989c" stroke-width="2"/><rect x="70" y="120" width="160" height="16" rx="3" fill="#aeb9bc"/><circle cx="214" cy="99" r="4" fill="#e2492c"/><rect x="226" y="200" width="12" height="60" rx="6" fill="#c9d2d5"/>'},
+ {c:'CCTV dome camera',b:'<rect x="120" y="40" width="60" height="40" fill="#d9e2e4"/><path d="M70 80h160a80 80 0 0 1 -160 0z" fill="#f4f7f8" stroke="#b5c3c7" stroke-width="3"/><circle cx="150" cy="118" r="34" fill="#11181d"/><circle cx="160" cy="108" r="10" fill="#3fb4cc"/><circle cx="164" cy="104" r="3" fill="#e8f7fa"/>'}
 ];
 const g=document.getElementById('gal');
-g.innerHTML=gal.map(x=>`<figure><div class="ph"><img src="images/${x.f}" alt="${x.c}" loading="lazy"></div><figcaption>${x.c}</figcaption></figure>`).join('');
+g.innerHTML=gal.map(x=>`<figure><div class="ph">${sc(x.b)}</div><figcaption>${x.c}</figcaption></figure>`).join('');
 const step=d=>{const w=g.querySelector('figure').offsetWidth+16;g.scrollBy({left:d*w,behavior:'smooth'})};
 document.getElementById('prev').addEventListener('click',()=>step(-1));
 document.getElementById('next').addEventListener('click',()=>step(1));
